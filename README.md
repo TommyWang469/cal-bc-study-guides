@@ -8,6 +8,7 @@ Each folder keeps the guide's TeX source, available PDF, and required figures to
 
 | Guide | Files |
 |---|---|
+| Precalculus practice test: Ch. 1–3 + basic trig (50 MCQ) | [PDF](guides/precalc-test-ch1-3/practice-test-precalc-ch1-3.pdf) · [TeX](guides/precalc-test-ch1-3/practice-test-precalc-ch1-3.tex) |
 | Test: Sections 7.3–7.6 | [PDF](guides/test-7.3-7.6/study-guide-test-7.3-7.6.pdf) · [TeX](guides/test-7.3-7.6/study-guide-test-7.3-7.6.tex) · [Overleaf ZIP](guides/test-7.3-7.6/study-guide-test-7.3-7.6-overleaf.zip) |
 | Test: Sections 5.7–6.2a | [PDF](guides/test-5.7-6.2a/study-guide-test-5.7-6.2a.pdf) · [TeX](guides/test-5.7-6.2a/study-guide-test-5.7-6.2a.tex) · [Overleaf ZIP](guides/test-5.7-6.2a/study-guide-test-5.7-6.2a-overleaf.zip) |
 | Weekly: Sections 5.7–6.2 | [PDF](guides/5.7-6.2/study-guide-5.7-6.2.pdf) · [TeX](guides/5.7-6.2/study-guide-5.7-6.2.tex) · [Overleaf ZIP](guides/5.7-6.2/study-guide-5.7-6.2-overleaf.zip) |

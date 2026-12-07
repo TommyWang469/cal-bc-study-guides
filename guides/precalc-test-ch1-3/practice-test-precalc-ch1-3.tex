@@ -1,0 +1,441 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.75in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,enumitem,fancyhdr,graphicx,array}
+\pagestyle{fancy}\fancyhf{}\lhead{\small Precalculus Practice Test}\rhead{\small Functions, Polynomials, Exponentials \& Logs, Trigonometry}\cfoot{\thepage}
+\setlength{\parindent}{0pt}\raggedbottom
+% work-space sizes: rescale all spacing here
+\newcommand{\wsS}{\vspace*{2cm}\penalty0 }
+\newcommand{\wsM}{\vspace*{3.5cm}\penalty0 }
+\newcommand{\wsL}{\vspace*{5cm}\penalty0 }
+\newcommand{\wsG}{\vspace*{1cm}\penalty0 }
+\newcommand{\prob}[1]{\par\noindent\textbf{#1.}\quad}
+\newcommand{\ansitem}[1]{\textbf{#1.}}
+% answer choices: four across, two by two, or one per line
+\newcommand{\chfour}[4]{\par\smallskip\begin{tabular}{@{}*{4}{p{.225\linewidth}}@{}}(A)\ #1&(B)\ #2&(C)\ #3&(D)\ #4\end{tabular}\par}
+\newcommand{\chtwo}[4]{\par\smallskip\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}(A)\ #1&(B)\ #2\\[6pt](C)\ #3&(D)\ #4\end{tabular}\par}
+\newenvironment{chlist}{\begin{enumerate}[label=(\Alph*),nosep,leftmargin=2.6em,itemsep=3pt]}{\end{enumerate}}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
+\textbf{Part A.} No calculator is allowed for Questions 1--45.\par\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\prob{1} The depth of water, in feet, at a certain place in a lake is modeled by a function $W$. The graph of $y=W(t)$ is shown for $0\le t\le30$, where $t$ is the number of days since the first day of a month. What are all intervals of $t$ on which the depth of water is increasing at a decreasing rate?
+\par\smallskip\begin{center}\includegraphics[width=.4\linewidth]{fig-precalc-1-3-q1.png}\end{center}
+\chfour{$(3,6)$ only}{$(3,12)$}{$(0,3)$ and $(18,30)$ only}{$(0,6)$ and $(18,30)$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{2} Which of the following functions is odd?
+\chfour{$f(x)=x^2+x$}{$f(x)=x^3+1$}{$f(x)=x^3-x$}{$f(x)=|x|+1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{3} The polynomial function $p$ is an odd function. If $p(3)=-4$ is a relative maximum of $p$, which of the following statements about $p(-3)$ must be true?
+\chtwo{$p(-3)=4$ is a relative maximum.}{$p(-3)=-4$ is a relative maximum.}{$p(-3)=4$ is a relative minimum.}{$p(-3)=-4$ is a relative minimum.}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{4} The table gives values of the function $g$ for selected values of $x$. The function $f$ is given by $f(x)=3^x+x^2$. What is the value of $f(g(3))$?
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline
+$x$&$-2$&$0$&$3$&$4$&$36$\\\hline
+$g(x)$&$4$&$\frac12$&$-2$&$3$&$9$\\\hline\end{tabular}\end{center}
+\chfour{$-72$}{$\dfrac{37}{9}$}{$9$}{$97$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{5} Let $f(x)=\sqrt{x+3}$ and $g(x)=\dfrac{1}{x-1}$. What is the domain of $g(f(x))$?
+\chtwo{$x\ge-3$}{$x\ge-3$, $x\ne1$}{$x\ge-3$, $x\ne-2$}{$x>-3$, $x\ne-2$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{6} Let $f(x)=\dfrac{2x+1}{x-3}$. Which of the following is $f^{-1}(x)$?
+\chfour{$\dfrac{x-3}{2x+1}$}{$\dfrac{3x+1}{x-2}$}{$\dfrac{3x-1}{x+2}$}{$\dfrac{x+3}{2-x}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{7} The table gives values for a polynomial function $f$ at selected values of $x$. Let $g(x)=af(bx)+c$, where $a$, $b$, and $c$ are positive constants. In the $xy$-plane, the graph of $g$ is constructed by applying three transformations to the graph of $f$ in this order: a horizontal dilation by a factor of $2$, a vertical dilation by a factor of $3$, and a vertical translation by $5$ units. What is the value of $g(-4)$?
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|c|}\hline
+$x$&$-8$&$-4$&$-2$&$-1$&$0$&$3$\\\hline
+$f(x)$&$87$&$55$&$5$&$-4$&$-7$&$20$\\\hline\end{tabular}\end{center}
+\chfour{$266$}{$170$}{$28$}{$20$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{8} The polynomial function $p$ is given by $p(x)=-4x^5+3x^2+1$. Which of the following statements about the end behavior of $p$ is true?
+\begin{chlist}
+\item The sign of the leading term of $p$ is positive, and the degree of the leading term of $p$ is even; therefore, $\lim_{x\to-\infty}p(x)=\infty$ and $\lim_{x\to\infty}p(x)=\infty$.
+\item The sign of the leading term of $p$ is negative, and the degree of the leading term of $p$ is odd; therefore, $\lim_{x\to-\infty}p(x)=\infty$ and $\lim_{x\to\infty}p(x)=-\infty$.
+\item The sign of the leading term of $p$ is positive, and the degree of the leading term of $p$ is odd; therefore, $\lim_{x\to-\infty}p(x)=-\infty$ and $\lim_{x\to\infty}p(x)=\infty$.
+\item The sign of the leading term of $p$ is negative, and the degree of the leading term of $p$ is odd; therefore, $\lim_{x\to-\infty}p(x)=-\infty$ and $\lim_{x\to\infty}p(x)=\infty$.
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{9} The figure shown is the graph of a polynomial function $g$. Which of the following could be an expression for $g(x)$?
+\par\smallskip\begin{center}\includegraphics[width=.3\linewidth]{fig-precalc-1-3-q9.png}\end{center}
+\chtwo{$0.25(x-5)(x-1)(x+8)$}{$0.25(x+5)(x+1)(x-8)$}{$0.25(x-5)^2(x-1)(x+8)$}{$0.25(x+5)^2(x+1)(x-8)$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{10} What is the remainder when $x^3-2x^2+3x-5$ is divided by $x-2$?
+\chfour{$-27$}{$1$}{$-1$}{$5$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{11} Which polynomial has real coefficients, leading coefficient $1$, the lowest possible degree, and zeros $2$ and $1+i$?
+\chtwo{$x^3-2x^2+2x-4$}{$x^3+4x^2+6x+4$}{$x^2-(3+i)x+(2+2i)$}{$x^3-4x^2+6x-4$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{12} The power function $f(x)=k\cdot x^a$ passes through the points $(1,3)$ and $(2,24)$. What are the values of $k$ and $a$?
+\chfour{$k=3$, $a=3$}{$k=3$, $a=8$}{$k=8$, $a=3$}{$k=24$, $a=1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{13} The function $g$ is given by $g(x)=x^3-3x^2-18x$, and the function $h$ is given by $h(x)=x^2-2x-35$. Let $k$ be the function given by $k(x)=\dfrac{h(x)}{g(x)}$. What is the domain of $k$?
+\begin{chlist}
+\item all real numbers $x$ where $x\ne0$
+\item all real numbers $x$ where $x\ne-5$, $x\ne7$
+\item all real numbers $x$ where $x\ne-3$, $x\ne0$, $x\ne6$
+\item all real numbers $x$ where $x\ne-5$, $x\ne-3$, $x\ne0$, $x\ne6$, $x\ne7$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{14} Which of the following functions has a zero at $x=3$ and has a graph in the $xy$-plane with a vertical asymptote at $x=2$ and a hole at $x=1$?
+\chtwo{$h(x)=\dfrac{x^2-4x+3}{x^2-3x+2}$}{$j(x)=\dfrac{x^2-5x+6}{x^2-3x+2}$}{$k(x)=\dfrac{x-3}{x^2-3x+2}$}{$m(x)=\dfrac{x-3}{x^2-4x+3}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{15} Let $r(x)=\dfrac{x^3-8}{x^2-4}$. Which of the following statements about the graph of $r$ is true?
+\begin{chlist}
+\item It has vertical asymptotes $x=2$ and $x=-2$.
+\item It has a hole at $(2,3)$, a vertical asymptote $x=-2$, and the horizontal asymptote $y=1$.
+\item It has a hole at $(2,3)$, a vertical asymptote $x=-2$, and the slant asymptote $y=x$.
+\item It has a hole at $(2,3)$, a vertical asymptote $x=-2$, and the slant asymptote $y=x+4$.
+\end{chlist}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{16} What is the solution set of $\dfrac{x-1}{x+2}\le0$?
+\chfour{$-2<x\le1$}{$-2\le x\le1$}{$-2<x<1$}{$x<-2$ or $x\ge1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{17} A food vendor developed a new sandwich type for sale. The vendor made estimates about the sales of the new sandwich type over time. A linear regression was used to develop a model for the sales over time. The figure shows a graph of the residuals of the linear regression. Which of the following statements about the linear regression is true?
+\par\smallskip\begin{center}\includegraphics[width=.42\linewidth]{fig-precalc-1-3-q17.png}\end{center}
+\begin{chlist}
+\item The linear model is not appropriate, because there is a clear pattern in the graph of the residuals.
+\item The linear model is not appropriate, because the graph of the residuals has more points above $0$ than below $0$.
+\item The linear model is appropriate, because there is a clear pattern in the graph of the residuals.
+\item The linear model is appropriate, because the positive residual farthest from $0$ and the negative residual farthest from $0$ are about the same distance, although more points are above $0$ than below $0$.
+\end{chlist}
+\end{minipage}\par
+\wsG
+
+\noindent\begin{minipage}{\linewidth}
+\prob{18} The value, in millions of dollars, of transactions processed by an online payment platform is modeled by the function $M$. The value is expected to increase by $6.1\%$ each quarter of a year. At time $t=0$ years, $54$ million dollars of transactions were processed. If $t$ is measured in years, which of the following is an expression for $M(t)$? (Note: A quarter is one fourth of a year.)
+\chfour{$54(0.061)^{t/4}$}{$54(0.061)^{4t}$}{$54(1.061)^{t/4}$}{$54(1.061)^{4t}$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{19} Iodine-131 has a half-life of $8$ days. In a particular sample, the amount of iodine-131 remaining after $d$ days can be modeled by the function $h$ given by $h(d)=A_0(0.5)^{d/8}$, where $A_0$ is the amount of iodine-131 in the sample at time $d=0$. Which of the following functions $k$ models the amount of iodine-131 remaining after $t$ hours, where $A_0$ is the amount of iodine-131 in the sample at time $t=0$? (There are $24$ hours in a day, so $t=24d$.)
+\chtwo{$k(t)=A_0(0.5)^{t/24}$}{$k(t)=A_0\left(0.5^{1/24}\right)^{8t}$}{$k(t)=A_0\left(0.5^{24}\right)^{t/8}$}{$k(t)=A_0\left(0.5^{1/192}\right)^{t}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{20} A population is modeled by $P(t)=\dfrac{500}{1+24e^{-0.3t}}$, where $t$ is in years. Which of the following gives the initial population and the value that $P(t)$ approaches as $t$ increases without bound?
+\chtwo{$P(0)=\frac{500}{24}$; approaches $500$}{$P(0)=20$; approaches $524$}{$P(0)=20$; approaches $500$}{$P(0)=500$; approaches $20$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{21} An investment earns $5\%$ annual interest compounded continuously. How many years does it take for the investment to double?
+\chfour{$\dfrac{\ln2}{0.05}$}{$\dfrac{2}{0.05}$}{$\dfrac{0.05}{\ln2}$}{$\dfrac{\log2}{\log1.05}$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{22} Let $k$, $w$, and $z$ be positive constants. Which of the following is equivalent to $\log_{10}\!\left(\dfrac{kz}{w^2}\right)$?
+\chtwo{$\log_{10}(k+z)-\log_{10}(2w)$}{$\log_{10}k+\log_{10}z-2\log_{10}w$}{$\log_{10}k+\log_{10}z-\frac12\log_{10}w$}{$\log_{10}k-\log_{10}z+2\log_{10}w$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{23} What are all values of $x$ for which $\ln(x^3)-\ln x=4$?
+\chtwo{$x=-2$ and $x=2$}{$x=-e^2$ and $x=e^2$}{$x=e^2$ only}{$x=e^4$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{24} Determine whether a linear, logarithmic, exponential, or power model best fits the data, and find the model.
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|}\hline
+$x$&$1$&$2$&$3$&$4$\\\hline
+$y$&$6$&$18$&$54$&$162$\\\hline\end{tabular}\end{center}
+\chfour{$y=6\cdot3^x$}{$y=2\cdot3^x$}{$y=6x^3$}{$y=52x-58$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{25} A data set of points $(x,y)$ is re-expressed as $(x,\ln y)$. The re-expressed points lie on the line $\ln y=mx+b$. Which of the following models fits the original data?
+\chfour{$y=m\ln x+b$}{$y=e^b\left(e^m\right)^x$}{$y=e^b x^m$}{$y=mx+b$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{26} For which type of data does a plot of $(\ln x,\ln y)$ appear linear?
+\chfour{linear}{logarithmic}{exponential}{power}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{27} Which of the following describes the transformations from the graph of $y=\cos x$ to the graph of $y=-2\cos(x+\pi)$?
+\begin{chlist}
+\item reflection over the $x$-axis, vertical stretch by a factor of $2$, shift left $\pi$
+\item reflection over the $x$-axis, vertical shrink by a factor of $\frac12$, shift left $\pi$
+\item vertical stretch by a factor of $2$, shift left $\pi$, no reflection
+\item reflection over the $y$-axis, horizontal shrink by a factor of $\frac12$, shift left $\pi$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{28} What is the period of $y=3\sin\!\left(\dfrac25x\right)$?
+\chfour{$\dfrac{2\pi}{5}$}{$\dfrac{4\pi}{5}$}{$5\pi$}{$6\pi$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{29} The figure shows the graph of a sinusoidal function $g$. What are the values of the period and amplitude of $g$?
+\par\smallskip\begin{center}\includegraphics[width=.5\linewidth]{fig-precalc-1-3-q29.png}\end{center}
+\chtwo{The period is $4$, and the amplitude is $3$.}{The period is $8$, and the amplitude is $3$.}{The period is $4$, and the amplitude is $6$.}{The period is $8$, and the amplitude is $6$.}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{30} For $y=\sin\!\left(x-\dfrac{\pi}{2}\right)$, what are the values of $y$ at $x=\pi$, $x=2\pi$, and $x=\dfrac{7\pi}{2}$, in that order?
+\chfour{$0,\ 0,\ -1$}{$1,\ -1,\ 0$}{$-1,\ 1,\ 0$}{$1,\ 1,\ -1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{31} Which equation has range $-4\le y\le6$ and period $2\pi$?
+\chfour{$y=5\sin x+1$}{$y=10\sin x+1$}{$y=5\sin x-1$}{$y=5\sin2x+1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{32} The amount of daylight varies sinusoidally with time $t$, in hours. At time zero there is no daylight, and the maximum amount of daylight, $1000$ units of light, occurs at noon. Which equation represents one period starting from time zero?
+\chtwo{$L=500\sin\!\left(\frac{\pi}{12}t\right)+500$}{$L=-500\cos\!\left(\frac{\pi}{12}t\right)+500$}{$L=-500\cos\!\left(\frac{\pi}{24}t\right)+500$}{$L=-500\cos\!\left(\frac{\pi}{6}t\right)+500$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{33} A Ferris wheel is $60$ feet in diameter. Patrons enter the ride $10$ feet off the ground, and it takes $3$ minutes to go once around. Which equation gives a patron's height $h$, in feet, $t$ minutes after entering at the lowest point?
+\chtwo{$h=30\cos\!\left(\frac{2\pi}{3}t\right)+40$}{$h=-30\cos\!\left(\frac{2\pi}{3}t\right)+30$}{$h=-30\cos(3t)+40$}{$h=-30\cos\!\left(\frac{2\pi}{3}t\right)+40$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{34} Let $f(x)=1+3\sec x$ and $g(x)=-5$. In the $xy$-plane, what are the $x$-coordinates of the points of intersection of the graphs of $f$ and $g$ for $0\le x<2\pi$?
+\chtwo{$x=\frac{\pi}{3}$ and $x=\frac{5\pi}{3}$}{$x=\frac{\pi}{6}$ and $x=\frac{5\pi}{6}$}{$x=\frac{2\pi}{3}$ and $x=\frac{4\pi}{3}$}{$x=\frac{7\pi}{6}$ and $x=\frac{11\pi}{6}$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{35} What are all values of $\theta$, $-\pi\le\theta\le\pi$, for which $2\cos\theta>-1$ and $2\sin\theta>\sqrt3$?
+\chtwo{$-\frac{5\pi}{6}<\theta<\frac{5\pi}{6}$}{$\frac{\pi}{6}<\theta<\frac{5\pi}{6}$ only}{$-\frac{2\pi}{3}<\theta<\frac{2\pi}{3}$ only}{$\frac{\pi}{3}<\theta<\frac{2\pi}{3}$ only}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{36} Which of the following describes the transformations from the graph of $y=\sin x$ to the graph of $y=\sin5x+2$?
+\begin{chlist}
+\item horizontal shrink by a factor of $\frac15$, shift up $2$
+\item horizontal stretch by a factor of $5$, shift up $2$
+\item vertical stretch by a factor of $5$, shift up $2$
+\item horizontal shrink by a factor of $\frac15$, shift left $2$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{37} What is the period of $y=\tan5x$?
+\chfour{$\dfrac{2\pi}{5}$}{$\dfrac{\pi}{5}$}{$5\pi$}{$10\pi$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{38} Which of the following is a vertical asymptote of the graph of $y=3\tan2x$?
+\chfour{$x=0$}{$x=\dfrac{\pi}{2}$}{$x=\dfrac{\pi}{4}$}{$x=\pi$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{39} For $y=-2\cos3x$, what are the value of $y$ at $x=0$, the value of $x$ between $0$ and $\dfrac{\pi}{3}$ at which $y=0$, and the value of $y$ at $x=\dfrac{\pi}{3}$, in that order?
+\chfour{$2,\ \dfrac{\pi}{6},\ -2$}{$-2,\ \dfrac{\pi}{3},\ 2$}{$-2,\ \dfrac{\pi}{6},\ -2$}{$-2,\ \dfrac{\pi}{6},\ 2$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{40} Which function has period $\dfrac{\pi}{2}$ and a graph that passes through $(0,1)$?
+\chfour{$y=\cos4x$}{$y=\sin4x$}{$y=\cos\dfrac{x}{4}$}{$y=\cos2x$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{41} What are the period, amplitude, and midline of $y=\sin\dfrac12x-4$?
+\begin{chlist}
+\item period $\pi$, amplitude $1$, midline $y=-4$
+\item period $4\pi$, amplitude $1$, midline $y=-4$
+\item period $4\pi$, amplitude $4$, midline $y=0$
+\item period $4\pi$, amplitude $\frac12$, midline $y=-4$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{42} What is the range of $y=-3\cos x-2$?
+\chfour{$-1\le y\le5$}{$-3\le y\le3$}{$-5\le y\le1$}{$-5\le y\le-2$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{43} What is the value of $\log_2 3\cdot\log_3 4\cdot\log_4 5\cdots\log_{63}64$?
+\chfour{$5$}{$\log_2 63$}{$32$}{$6$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{44} Let $f(x)=\dfrac{x+1}{x-1}$. The function $f$ is applied to the number $3$ a total of $2027$ times: $f(f(\cdots f(3)\cdots))$. What is the result?
+\chfour{$3$}{$\frac12$}{$-3$}{$2$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{45} How many solutions does $\sin3x=\dfrac12$ have for $0\le x<2\pi$?
+\chfour{$2$}{$3$}{$4$}{$6$}
+\end{minipage}\par
+\wsM
+
+\clearpage
+\textbf{Part B.} A graphing calculator is required for some of Questions 46--50.\par\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\prob{46} The temperature, in degrees Celsius ($^\circ$C), in a city on a particular day is modeled by the function $T$ defined by $T(t)=\dfrac{75t^3-836t^2+3100t-4185}{14t^2+10t-35}$, where $t$ is measured in hours from 12 P.M. for $2\le t\le9$. Based on the model, how many hours did it take for the temperature to increase from $0^\circ$C to $5^\circ$C?
+\chfour{$7.701$}{$5.420$}{$4.114$}{$2.280$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{47} The table presents values for a function $f$ at selected values of $x$. An exponential regression $y=ab^x$ is used to model these data. What is the value of $f(1.5)$ predicted by the exponential function model?
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|}\hline
+$x$&$-2$&$-1$&$1$&$2$\\\hline
+$f(x)$&$10$&$15$&$40$&$56$\\\hline\end{tabular}\end{center}
+\chfour{$46.767$}{$47.342$}{$47.800$}{$47.917$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{48} The table gives a set of data. Which of the following is the linear regression equation for the re-expressed data $(x,\log y)$?
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline
+$x$&$2$&$4$&$5$&$8$&$9$\\\hline
+$y$&$7$&$15$&$23$&$77$&$115$\\\hline\end{tabular}\end{center}
+\chtwo{$\log y=0.489x+0.174$}{$\log y=0.402x+1.126$}{$\log y=0.174x+0.489$}{$\log y=0.174x+3.083$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{49} The number of minutes of daylight per day for a certain city can be modeled by the function $D$ given by $D(t)=160\cos\!\left(\dfrac{2\pi}{365}(t-172)\right)+729$, where $t$ is the day of the year for $1\le t\le365$. Which of the following best describes the behavior of $D(t)$ on day $150$?
+\begin{chlist}
+\item The number of minutes of daylight per day is increasing at a decreasing rate.
+\item The number of minutes of daylight per day is decreasing at a decreasing rate.
+\item The number of minutes of daylight per day is increasing at an increasing rate.
+\item The number of minutes of daylight per day is decreasing at an increasing rate.
+\end{chlist}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{50} A theme park thrill ride involves a tower and a carriage that rapidly moves passengers up and down along a vertical axis, as shown in the figure. The carriage is lifted to the top of the tower, then released to move down the tower. The ride involves $10$ controlled bounces from the highest point to the lowest point, and back to the highest point. A point $X$ is located on the bottom of the carriage. The height of $X$ above the ground, in feet, can be modeled by a periodic function $H$. At time $t=0$ seconds, $X$ is at its highest point of $120$ feet. The lowest point for $X$ is at a height of $20$ feet. The next time $X$ is at its highest point is at time $t=8$ seconds, which is the end of the first bounce. Which of the following can be an expression for $H(t)$, where $t$ is the time in seconds?
+\par\smallskip\begin{center}\includegraphics[width=.25\linewidth]{fig-precalc-1-3-q50.png}\end{center}
+\chfour{$50\sin\!\left(\frac{\pi}{4}t\right)+70$}{$50\cos\!\left(\frac{\pi}{4}t\right)+70$}{$50\sin\!\left(\frac{\pi}{8}t\right)+70$}{$50\cos\!\left(\frac{\pi}{8}t\right)+70$}
+\end{minipage}\par
+\wsS
+
+\clearpage
+\section*{Answer Key}
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{*{5}{p{.15\linewidth}}}
+% ANSWERS
+\ansitem{1} A & \ansitem{11} D & \ansitem{21} A & \ansitem{31} A & \ansitem{41} B\\
+\ansitem{2} C & \ansitem{12} A & \ansitem{22} B & \ansitem{32} B & \ansitem{42} C\\
+\ansitem{3} C & \ansitem{13} C & \ansitem{23} C & \ansitem{33} D & \ansitem{43} D\\
+\ansitem{4} B & \ansitem{14} A & \ansitem{24} B & \ansitem{34} C & \ansitem{44} D\\
+\ansitem{5} C & \ansitem{15} C & \ansitem{25} B & \ansitem{35} D & \ansitem{45} D\\
+\ansitem{6} B & \ansitem{16} A & \ansitem{26} D & \ansitem{36} A & \ansitem{46} D\\
+\ansitem{7} D & \ansitem{17} A & \ansitem{27} A & \ansitem{37} B & \ansitem{47} A\\
+\ansitem{8} B & \ansitem{18} D & \ansitem{28} C & \ansitem{38} C & \ansitem{48} C\\
+\ansitem{9} C & \ansitem{19} D & \ansitem{29} B & \ansitem{39} D & \ansitem{49} A\\
+\ansitem{10} B & \ansitem{20} C & \ansitem{30} B & \ansitem{40} A & \ansitem{50} B\\
+\end{tabular}\end{center}
+
+\subsection*{Worked Solutions for 43--45}
+\textbf{43.} By the change-of-base formula, $\log_k(k+1)=\dfrac{\ln(k+1)}{\ln k}$. The product telescopes:
+\[\frac{\ln3}{\ln2}\cdot\frac{\ln4}{\ln3}\cdot\frac{\ln5}{\ln4}\cdots\frac{\ln64}{\ln63}=\frac{\ln64}{\ln2}=\log_2 64=\boxed{6}.\]
+Multiplying 62 logarithms one at a time never finishes; writing each as a quotient makes every middle factor cancel. Trap: (C) $32$ comes from counting factors instead of cancelling them.
+
+\medskip\textbf{44.} Compute $f(f(x))$ for $x\ne1$:
+\[f(f(x))=\frac{\frac{x+1}{x-1}+1}{\frac{x+1}{x-1}-1}=\frac{(x+1)+(x-1)}{(x+1)-(x-1)}=\frac{2x}{2}=x.\]
+So $f$ is its own inverse, and applying it twice returns the input. Since $f(3)=2$ and $f(2)=3$, the values alternate $3\to2\to3\to2\to\cdots$. After an odd number of applications the result is $f(3)=\boxed{2}$. Trap: (A) $3$ is the result after an \emph{even} number of applications.
+
+\medskip\textbf{45.} Let $u=3x$. As $x$ runs over $0\le x<2\pi$, $u$ runs over $0\le u<6\pi$, which is three full periods of $\sin u$. In each period, $\sin u=\frac12$ twice (at $u=\frac{\pi}{6}$ and $u=\frac{5\pi}{6}$, plus multiples of $2\pi$), so there are $3\times2=\boxed{6}$ solutions:
+\[x=\frac{\pi}{18},\ \frac{5\pi}{18},\ \frac{13\pi}{18},\ \frac{17\pi}{18},\ \frac{25\pi}{18},\ \frac{29\pi}{18}.\]
+Trap: (A) $2$ solves $\sin x=\frac12$ and forgets the $3$; (B) $3$ counts one solution per period instead of two.
+
+\clearpage
+% === SOURCELIST ===
+\section*{Source List}
+These questions come from the AP Precalculus sample exam questions and class review worksheets and notes. Questions from worksheets and notes were rewritten as multiple choice.
+\medskip
+\begin{center}\small\setlength{\tabcolsep}{12pt}\renewcommand{\arraystretch}{0.95}\begin{tabular}{ll}\hline
+Test question & Source\\\hline
+1, 3, 4, 7, 8, 9 & AP Precalculus CED sample MC \#2, \#4, \#10, \#7, \#1, \#6\\
+13, 14, 17, 18, 19 & AP Precalculus CED sample MC \#5, \#3, \#11, \#12, \#13\\
+22, 23, 29, 34, 35 & AP Precalculus CED sample MC \#8, \#14, \#16, \#15, \#18\\
+46, 47, 49, 50 & AP Precalculus CED sample MC \#20, \#21, \#22, \#24\\\hline
+24 & 3.5B Notes: Logarithmic Re-Expression, Ex.~2\\
+25, 26 & 3.5B Notes: Logarithmic Re-Expression, semi-log and log-log summary\\
+48 & 3.5B Notes: Logarithmic Re-Expression, Ex.~3 (E)\\\hline
+27 & Graphing Trig Functions Review \#1\\
+28 & Graphing Trig Functions Review \#7\\
+30 & Graphing Trig Functions Review \#13\\
+31 & Graphing Trig Functions Review \#15\\
+32 & Graphing Trig Functions Review \#17\\
+33 & Graphing Trig Functions Review \#18\\\hline
+36, 37, 38 & Graphing Trig Functions Review \#2, \#4, \#10\\
+39, 40 & Graphing Trig Functions Review \#14, \#16\\
+41, 42 & Graphing Trig Functions Review \#20, \#24\\\hline
+2, 5, 6, 10, 11, 12, 15, 16, 20, 21 & Original; not from any source\\
+43, 44, 45 & Original; not from any source (worked solutions in the key)\\\hline
+\end{tabular}\end{center}
+\end{document}
