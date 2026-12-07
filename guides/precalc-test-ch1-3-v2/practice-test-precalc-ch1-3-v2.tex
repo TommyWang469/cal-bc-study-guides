@@ -184,7 +184,7 @@ Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
 \wsS
 
 \noindent\begin{minipage}{\linewidth}
-\prob{25} A data set of points $(x,y)$ is re-expressed as $(\ln x,y)$. The re-expressed points lie on a line. Which type of model best fits the original data?
+\prob{25} A data set of points $(x,y)$ is re-expressed as $(\ln x,y)$. The re-expressed points lie on a line that is not horizontal. Which type of model best fits the original data?
 \chfour{linear}{logarithmic}{exponential}{power}
 \end{minipage}\par
 \wsS
@@ -201,7 +201,7 @@ Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
 \wsS
 
 \noindent\begin{minipage}{\linewidth}
-\prob{27} Which of the following describes the transformations from the graph of $y=\tan x$ to the graph of $y=\tan\dfrac13x-4$?
+\prob{27} Which of the following describes the transformations from the graph of $y=\tan x$ to the graph of $y=\tan\!\left(\dfrac13x\right)-4$?
 \begin{chlist}
 \item horizontal stretch by a factor of $3$, shift down $4$
 \item horizontal shrink by a factor of $\frac13$, shift down $4$
@@ -212,7 +212,7 @@ Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
 \wsS
 
 \noindent\begin{minipage}{\linewidth}
-\prob{28} What is the period of $y=\cos\dfrac12x$?
+\prob{28} What is the period of $y=\cos\!\left(\dfrac12x\right)$?
 \chfour{$\pi$}{$\dfrac{\pi}{2}$}{$2\pi$}{$4\pi$}
 \end{minipage}\par
 \wsS
@@ -331,7 +331,7 @@ Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
 \wsM
 
 \clearpage
-\textbf{Part B.} A graphing calculator is required for some of Questions 46--50.\par\medskip
+\textbf{Part B.} A graphing calculator is required for some of Questions 46--50. Round numerical answers to the nearest thousandth.\par\medskip
 
 \noindent\begin{minipage}{\linewidth}
 \prob{46} Let $f$ be an increasing function defined for $x\ge0$. The table gives values of $f(x)$ at selected values of $x$. The function $g$ is given by $g(x)=\dfrac{x^3-14x-27}{x+2}$, and $h(x)=g(f(x))$. What is the value of $h(5)$?
@@ -347,7 +347,7 @@ Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
 \wsM
 
 \noindent\begin{minipage}{\linewidth}
-\prob{48} An exponential regression $y=ab^x$ is used to model the data in the table. What is the value of $y$ at $x=6$ predicted by the exponential model?
+\prob{48} An exponential regression $y=ab^x$ is used to model the data in the table. What is the value of $y$ at $x=6$ predicted by the exponential model? (Use the exponential regression on a graphing calculator, which fits a line to $(x,\ln y)$.)
 \par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline
 $x$&$2$&$3$&$5$&$7$&$8$\\\hline
 $y$&$10.1$&$21.3$&$93.9$&$414.3$&$869.9$\\\hline\end{tabular}\end{center}
@@ -396,10 +396,11 @@ Trap: (A) $12$ assumes $p(0)=p(4)$ by symmetry; (B) $-6$ forgets the factor $k=2
 \medskip\textbf{45.} Sketch $y=\sin x$ and the line $y=\frac{x}{10}$. Because $|\sin x|\le1$, any intersection has $\left|\frac{x}{10}\right|\le1$, so $-10\le x\le10$.
 \begin{itemize}[nosep]
 \item $x=0$ is a solution.
-\item On $(0,\pi]$: the sine curve starts above the line (its slope at $0$ is $1>\frac1{10}$) and ends below it ($\sin\pi=0<\frac{\pi}{10}$), so they cross once.
+\item On $(0,\pi]$: the sine curve is above the line at $x=\frac{\pi}{2}$ ($1>\frac{\pi}{20}$) and below it at $x=\pi$ ($0<\frac{\pi}{10}$), so they cross at least once.
 \item On $(\pi,2\pi)$: $\sin x<0<\frac{x}{10}$, so there are no solutions.
-\item On $(2\pi,3\pi)$: the sine curve rises to $1$ at $x=\frac{5\pi}{2}\approx7.85$, where the line is only about $0.79$, so it crosses the line twice.
+\item On $(2\pi,3\pi)$: the sine curve rises to $1$ at $x=\frac{5\pi}{2}\approx7.85$, where the line is only about $0.79$, and it is below the line at both $2\pi$ and $3\pi$, so it crosses the line at least twice.
 \item On $[3\pi,10]$: $\sin x\le0<\frac{x}{10}$, so there are no solutions.
+\item Exactly: on $[0,\pi]$ and on $[2\pi,3\pi]$ the sine curve is concave down, so $\sin x-\frac{x}{10}$ is concave down there too, and a concave-down graph meets the $x$-axis at most twice. On $[0,\pi]$ one of those two is $x=0$, so the crossing found above is the only other one; on $[2\pi,3\pi]$ there are exactly the two found above.
 \end{itemize}
 That gives $3$ positive solutions. Both sides are odd functions, so there are also $3$ negative solutions. The total is $3+3+1=\boxed{7}$. Trap: (B) $6$ forgets $x=0$; (A) $3$ counts only one side.
 \end{document}
