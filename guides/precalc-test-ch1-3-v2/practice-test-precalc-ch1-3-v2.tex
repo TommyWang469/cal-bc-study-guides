@@ -1,0 +1,405 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=.75in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,enumitem,fancyhdr,graphicx,array}
+\pagestyle{fancy}\fancyhf{}\lhead{\small Precalculus Practice Test 2}\rhead{\small Functions, Polynomials, Exponentials \& Logs, Trigonometry}\cfoot{\thepage}
+\setlength{\parindent}{0pt}\raggedbottom
+% work-space sizes: rescale all spacing here
+\newcommand{\wsS}{\vspace*{2cm}\penalty0 }
+\newcommand{\wsM}{\vspace*{3.5cm}\penalty0 }
+\newcommand{\wsL}{\vspace*{5cm}\penalty0 }
+\newcommand{\wsG}{\vspace*{1cm}\penalty0 }
+\newcommand{\prob}[1]{\par\noindent\textbf{#1.}\quad}
+\newcommand{\ansitem}[1]{\textbf{#1.}}
+% answer choices: four across, two by two, or one per line
+\newcommand{\chfour}[4]{\par\smallskip\begin{tabular}{@{}*{4}{p{.225\linewidth}}@{}}(A)\ #1&(B)\ #2&(C)\ #3&(D)\ #4\end{tabular}\par}
+\newcommand{\chtwo}[4]{\par\smallskip\begin{tabular}{@{}p{.46\linewidth}p{.46\linewidth}@{}}(A)\ #1&(B)\ #2\\[6pt](C)\ #3&(D)\ #4\end{tabular}\par}
+\newenvironment{chlist}{\begin{enumerate}[label=(\Alph*),nosep,leftmargin=2.6em,itemsep=3pt]}{\end{enumerate}}
+\newcommand{\ftable}{\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline
+$x$&$1$&$2$&$3$&$4$&$5$\\\hline
+$f(x)$&$-10$&$-5$&$4$&$17$&$34$\\\hline\end{tabular}\end{center}}
+\renewcommand{\arraystretch}{1.25}
+\begin{document}
+Name: \rule{2.8in}{.4pt}\hfill Date: \rule{1.2in}{.4pt}\par\medskip
+\textbf{Part A.} No calculator is allowed for Questions 1--45.\par\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\prob{1} Let $f$ be an increasing function defined for $x\ge0$. The table gives values of $f(x)$ at selected values of $x$. What is the value of $f^{-1}(4)$?
+\ftable
+\chfour{$17$}{$3$}{$\dfrac{1}{17}$}{$-5$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{2} Which of the following functions is even?
+\chfour{$f(x)=x^3+x$}{$f(x)=x^2+x$}{$f(x)=(x+1)^2$}{$f(x)=x^4-3x^2+2$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{3} What is the domain of $f(x)=\dfrac{\sqrt{4-x}}{x+1}$?
+\chfour{$x\le4$}{$x\le4$, $x\ne-1$}{$x<4$, $x\ne-1$}{$x\ge4$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{4} Let $f(x)=x^2-1$ and $g(x)=2x+3$. What is the value of $f(g(-1))$?
+\chfour{$0$}{$3$}{$1$}{$-1$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{5} Let $f(x)=(x-5)^3+2$. Which of the following is $f^{-1}(x)$?
+\chtwo{$\sqrt[3]{x+2}-5$}{$(x-2)^3+5$}{$\sqrt[3]{x-2}+5$}{$\sqrt[3]{x-5}+2$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{6} The point $(1,4)$ is on the graph of $y=f(x)$. Let $g(x)=-f(x-2)+3$. Which point must be on the graph of $g$?
+\chfour{$(-1,-1)$}{$(3,7)$}{$(-1,7)$}{$(3,-1)$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{7} What is the average rate of change of $f(x)=x^2-3x$ on the interval $1\le x\le4$?
+\chfour{$2$}{$6$}{$-2$}{$\dfrac12$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{8} What are all zeros of $f(x)=|x-2|-3$?
+\chfour{$x=5$ only}{$x=-5$ and $x=1$}{$x=-1$ and $x=5$}{$x=-1$ only}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{9} The function $g$ is given by $g(x)=\dfrac{x^3-14x-27}{x+2}$. What is $\displaystyle\lim_{x\to-\infty}g(x)$?
+\chfour{$-\infty$}{$1$}{$0$}{$\infty$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{10} Let $p(x)=x(x-3)^2(x+1)$. Which of the following statements about the graph of $p$ is true?
+\begin{chlist}
+\item The graph crosses the $x$-axis at $x=3$.
+\item The graph touches the $x$-axis at $x=3$ but does not cross it.
+\item The graph has a vertical asymptote at $x=3$.
+\item The graph touches the $x$-axis at $x=-1$ but does not cross it.
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{11} The number $2$ is a zero of $p(x)=x^3-6x^2+11x-6$. What are the other zeros of $p$?
+\chfour{$1$ and $3$}{$-1$ and $-3$}{$1$ and $-3$}{$-2$ and $3$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{12} Which of the following is equal to $(2+3i)(1-i)$?
+\chfour{$2-3i$}{$-1+i$}{$5+i$}{$5-i$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{13} For what value of $k$ is $x-1$ a factor of $x^3+kx^2-4x+2$?
+\chfour{$-1$}{$1$}{$3$}{$-3$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{14} Let $f(x)=\dfrac{3x^2-1}{2x^2+x}$. Which of the following lists the horizontal and vertical asymptotes of the graph of $f$?
+\begin{chlist}
+\item horizontal asymptote $y=\frac32$; vertical asymptotes $x=0$ and $x=-\frac12$
+\item horizontal asymptote $y=0$; vertical asymptotes $x=0$ and $x=-\frac12$
+\item horizontal asymptote $y=\frac32$; vertical asymptote $x=\frac12$ only
+\item horizontal asymptote $y=3$; vertical asymptotes $x=0$ and $x=\frac12$
+\end{chlist}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{15} Let $r(x)=\dfrac{x^2-9}{x^2-x-6}$. Which of the following statements about the graph of $r$ is true?
+\begin{chlist}
+\item It has vertical asymptotes $x=3$ and $x=-2$.
+\item It has a hole at $(3,0)$ and a vertical asymptote $x=-2$.
+\item It has a hole at $(-3,0)$ and a vertical asymptote $x=-2$.
+\item It has a hole at $\left(3,\frac65\right)$ and a vertical asymptote $x=-2$.
+\end{chlist}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{16} What is the solution set of $x^2-x-12>0$?
+\chtwo{$-3<x<4$}{$x<-3$ or $x>4$}{$x<-4$ or $x>3$}{$-4<x<3$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{17} The quantity $y$ varies inversely as the square of $x$, and $y=8$ when $x=2$. What is $y$ when $x=4$?
+\chfour{$4$}{$16$}{$2$}{$\dfrac12$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{18} Let $f$ be an increasing function defined for $x\ge0$. The table gives values of $f(x)$ at selected values of $x$. Based on the table, which of the following function types best models $f$?
+\ftable
+\chfour{linear}{quadratic}{exponential}{logarithmic}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{19} Let $g(x)=3\ln x-\dfrac12\ln x$. Which of the following is equivalent to $g(x)$?
+\chfour{$\ln\!\left(\dfrac{5x}{2}\right)$}{$\ln\!\left(x^6\right)$}{$\ln\!\left(x^{7/2}\right)$}{$\ln\!\left(x^{5/2}\right)$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{20} Let $k(x)=8e^{3x}-e$. What value of $x$ satisfies $k(x)=3e$?
+\chfour{$\dfrac{1-\ln2}{3}$}{$\dfrac{1+\ln2}{3}$}{$\dfrac{\ln\frac12}{3}$}{$\dfrac13-\ln2$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{21} A population is modeled by $P(t)=\dfrac{1200}{1+5e^{-0.4t}}$, where $t$ is in years. At what time $t$ does the population reach half of its carrying capacity?
+\chfour{$0.4\ln5$}{$\dfrac{\ln2}{0.4}$}{$2.5\ln5$}{$\dfrac{5}{0.4}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{22} A substance has initial amount $A_0$ and loses $30\%$ of its amount each year. Which expression gives the amount remaining after $t$ years?
+\chfour{$A_0(0.3)^t$}{$A_0(1-0.3t)$}{$A_0(1.3)^t$}{$A_0(0.7)^t$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{23} What are all solutions of $\log_2x+\log_2(x-2)=3$?
+\chfour{$x=4$}{$x=-2$ and $x=4$}{$x=5$}{$x=-2$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{24} What value of $x$ satisfies $4^{x+1}=8^x$?
+\chfour{$\dfrac12$}{$1$}{$2$}{$4$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{25} A data set of points $(x,y)$ is re-expressed as $(\ln x,y)$. The re-expressed points lie on a line. Which type of model best fits the original data?
+\chfour{linear}{logarithmic}{exponential}{power}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{26} Which of the following gives the domain and the vertical asymptote of $y=\log_3(x-2)+1$?
+\begin{chlist}
+\item domain $x>0$; vertical asymptote $x=0$
+\item domain $x>1$; vertical asymptote $x=1$
+\item domain $x>-2$; vertical asymptote $x=-2$
+\item domain $x>2$; vertical asymptote $x=2$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{27} Which of the following describes the transformations from the graph of $y=\tan x$ to the graph of $y=\tan\dfrac13x-4$?
+\begin{chlist}
+\item horizontal stretch by a factor of $3$, shift down $4$
+\item horizontal shrink by a factor of $\frac13$, shift down $4$
+\item vertical shrink by a factor of $\frac13$, shift down $4$
+\item horizontal stretch by a factor of $3$, shift right $4$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{28} What is the period of $y=\cos\dfrac12x$?
+\chfour{$\pi$}{$\dfrac{\pi}{2}$}{$2\pi$}{$4\pi$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{29} Which of the following is a vertical asymptote of the graph of $y=-\tan\dfrac{x}{4}-1$?
+\chfour{$x=\dfrac{\pi}{2}$}{$x=\pi$}{$x=2\pi$}{$x=4\pi$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{30} What are the period, amplitude, and midline of $y=-5\sin4x$?
+\begin{chlist}
+\item period $8\pi$, amplitude $5$, midline $y=0$
+\item period $\frac{\pi}{2}$, amplitude $5$, midline $y=0$
+\item period $\frac{\pi}{2}$, amplitude $-5$, midline $y=0$
+\item period $\frac{\pi}{2}$, amplitude $5$, midline $y=-5$
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{31} Which of the following is a vertical asymptote of the graph of $y=5\tan\!\left(x+\dfrac{3\pi}{2}\right)$?
+\chfour{$x=\dfrac{\pi}{2}$}{$x=\dfrac{\pi}{4}$}{$x=-\dfrac{3\pi}{2}$}{$x=0$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{32} The graph of $y=\cos(x-2\pi)$ is the same as the graph of which function?
+\chfour{$y=\cos x$}{$y=-\cos x$}{$y=\cos x-2\pi$}{$y=\sin x$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{33} The blades of an electric fan rotate and complete $5$ rotations every second. Point $B$ is on the tip of one of the fan blades, $6$ inches from the center of the fan, and is directly above the center at time $t=0$ seconds. The center of the fan is $20$ inches above a level table. As the blades rotate at a constant speed, the distance $h(t)$, in inches, between $B$ and the table changes periodically, where $t$ is in seconds. Which of the following could be an expression for $h(t)$?
+\chtwo{$6\sin(10\pi t)+20$}{$6\cos\!\left(\frac{2\pi}{5}t\right)+20$}{$6\cos(10\pi t)+20$}{$20\cos(10\pi t)+6$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{34} The graph of a sinusoidal function $h$ and its dashed midline are shown for two full cycles, with $t$ increasing to the right. The $t$-coordinate of point $K$ is $t_1$, and the $t$-coordinate of point $P$ is $t_2$. Which of the following is true about $h$ on the interval $(t_1,t_2)$?
+\par\smallskip\begin{center}\includegraphics[width=.55\linewidth]{fig-precalc-v2-q34.png}\end{center}
+\begin{chlist}
+\item $h$ is increasing, and the rate of change of $h$ is increasing.
+\item $h$ is increasing, and the rate of change of $h$ is decreasing.
+\item $h$ is decreasing, and the rate of change of $h$ is increasing.
+\item $h$ is decreasing, and the rate of change of $h$ is decreasing.
+\end{chlist}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{35} What are all solutions of $2(\sin x)(\cos x)-\cos x=0$ in the interval $0\le x\le\dfrac{\pi}{2}$?
+\chtwo{$x=\frac{\pi}{6}$ only}{$x=\frac{\pi}{2}$ only}{$x=\frac{\pi}{6}$ and $x=\frac{\pi}{2}$}{$x=\frac{\pi}{6}$ and $x=\frac{5\pi}{6}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{36} Let $m(x)=\cos(2x)+4$. What are all values of $x$ in the interval $0\le x<\pi$ for which $m(x)=\dfrac92$?
+\chtwo{$x=\frac{\pi}{3}$ and $x=\frac{5\pi}{3}$}{$x=\frac{\pi}{6}$ only}{$x=\frac{\pi}{12}$ and $x=\frac{5\pi}{12}$}{$x=\frac{\pi}{6}$ and $x=\frac{5\pi}{6}$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{37} What is the value of $\cos\dfrac{4\pi}{3}+\sin\dfrac{5\pi}{6}$?
+\chfour{$0$}{$1$}{$-1$}{$\sqrt3$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{38} A circle has radius $6$ cm. What is the length of the arc cut off by a central angle of $150^\circ$?
+\chfour{$900$ cm}{$\dfrac{5\pi}{2}$ cm}{$5\pi$ cm}{$10\pi$ cm}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{39} If $\sin\theta<0$ and $\tan\theta>0$, in which quadrant does the terminal side of $\theta$ lie?
+\chfour{I}{II}{III}{IV}
+\end{minipage}\par
+\wsG
+
+\noindent\begin{minipage}{\linewidth}
+\prob{40} The terminal side of angle $\theta$ in standard position passes through the point $(-3,4)$. What is $\cos\theta$?
+\chfour{$\dfrac35$}{$-\dfrac35$}{$\dfrac45$}{$-\dfrac43$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{41} A sinusoidal function has a maximum value of $11$ at $x=0$, and its next minimum value is $-3$ at $x=4$. Which of the following could be the function?
+\chtwo{$y=7\cos\!\left(\frac{\pi}{4}x\right)+4$}{$y=7\cos\!\left(\frac{\pi}{8}x\right)+4$}{$y=14\cos\!\left(\frac{\pi}{4}x\right)+4$}{$y=7\sin\!\left(\frac{\pi}{4}x\right)+4$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{42} On which interval are both $y=\sin x$ and $y=\cos x$ decreasing?
+\chfour{$\left(0,\dfrac{\pi}{2}\right)$}{$\left(\dfrac{\pi}{2},\pi\right)$}{$\left(\pi,\dfrac{3\pi}{2}\right)$}{$\left(\dfrac{3\pi}{2},2\pi\right)$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{43} Let $f(x)=2^x+2^{-x}$. If $f(a)=5$, what is the value of $f(2a)$?
+\chfour{$10$}{$25$}{$23$}{$27$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{44} The polynomial $p$ has degree $3$, its zeros are $1$, $2$, and $3$, and $p(4)=12$. What is the value of $p(0)$?
+\chfour{$12$}{$-6$}{$6$}{$-12$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{45} How many real solutions does the equation $\sin x=\dfrac{x}{10}$ have?
+\chfour{$3$}{$6$}{$7$}{$10$}
+\end{minipage}\par
+\wsM
+
+\clearpage
+\textbf{Part B.} A graphing calculator is required for some of Questions 46--50.\par\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\prob{46} Let $f$ be an increasing function defined for $x\ge0$. The table gives values of $f(x)$ at selected values of $x$. The function $g$ is given by $g(x)=\dfrac{x^3-14x-27}{x+2}$, and $h(x)=g(f(x))$. What is the value of $h(5)$?
+\ftable
+\chfour{$1077.806$}{$4.000$}{$17.000$}{$1141.206$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{47} Students completed a class and then took a test each month to measure how much content they retained. At time $t=0$ the group scored $75$ points, and after $3$ months ($t=3$) the group scored $70.84$ points. The group's score is modeled by $R(t)=a+b\ln(t+1)$, where $t$ is the number of months since the initial test. Based on the model, at what time $t$ is the group's predicted score $65$ points?
+\chfour{$27.007$}{$7.212$}{$26.007$}{$28.007$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{48} An exponential regression $y=ab^x$ is used to model the data in the table. What is the value of $y$ at $x=6$ predicted by the exponential model?
+\par\smallskip\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline
+$x$&$2$&$3$&$5$&$7$&$8$\\\hline
+$y$&$10.1$&$21.3$&$93.9$&$414.3$&$869.9$\\\hline\end{tabular}\end{center}
+\chfour{$250.326$}{$411.338$}{$304.762$}{$197.181$}
+\end{minipage}\par
+\wsM
+
+\noindent\begin{minipage}{\linewidth}
+\prob{49} What is the largest real zero of $p(x)=x^3-4x+1$?
+\chfour{$0.254$}{$1.861$}{$-2.115$}{$2.115$}
+\end{minipage}\par
+\wsS
+
+\noindent\begin{minipage}{\linewidth}
+\prob{50} The depth of water, in feet, at a dock is modeled by $D(t)=3.2\cos(0.52t)+9.7$, where $t$ is the number of hours after midnight, for $0\le t\le12$. For how many hours during this interval is the depth greater than $11$ feet?
+\chfour{$2.216$}{$4.349$}{$7.651$}{$9.867$}
+\end{minipage}\par
+\wsS
+
+\clearpage
+\section*{Answer Key}
+\begin{center}\renewcommand{\arraystretch}{1.35}
+\begin{tabular}{*{5}{p{.15\linewidth}}}
+% ANSWERS
+\ansitem{1} B & \ansitem{11} A & \ansitem{21} C & \ansitem{31} D & \ansitem{41} A\\
+\ansitem{2} D & \ansitem{12} C & \ansitem{22} D & \ansitem{32} A & \ansitem{42} B\\
+\ansitem{3} B & \ansitem{13} B & \ansitem{23} A & \ansitem{33} C & \ansitem{43} C\\
+\ansitem{4} A & \ansitem{14} A & \ansitem{24} C & \ansitem{34} B & \ansitem{44} D\\
+\ansitem{5} C & \ansitem{15} D & \ansitem{25} B & \ansitem{35} C & \ansitem{45} C\\
+\ansitem{6} D & \ansitem{16} B & \ansitem{26} D & \ansitem{36} D & \ansitem{46} A\\
+\ansitem{7} A & \ansitem{17} C & \ansitem{27} A & \ansitem{37} A & \ansitem{47} A\\
+\ansitem{8} C & \ansitem{18} B & \ansitem{28} D & \ansitem{38} C & \ansitem{48} D\\
+\ansitem{9} D & \ansitem{19} D & \ansitem{29} C & \ansitem{39} C & \ansitem{49} B\\
+\ansitem{10} B & \ansitem{20} A & \ansitem{30} B & \ansitem{40} B & \ansitem{50} B\\
+\end{tabular}\end{center}
+
+\subsection*{Worked Solutions for 43--45}
+\textbf{43.} Square $f(a)$:
+\[\left(2^a+2^{-a}\right)^2=2^{2a}+2\cdot2^a\cdot2^{-a}+2^{-2a}=2^{2a}+2+2^{-2a}=f(2a)+2.\]
+So $f(2a)=5^2-2=\boxed{23}$. Solving $2^a+2^{-a}=5$ for $a$ first works but is slow; squaring skips it. Trap: (B) $25$ forgets the middle term $2\cdot2^a\cdot2^{-a}=2$; (A) $10$ doubles $f(a)$.
+
+\medskip\textbf{44.} A degree-3 polynomial with zeros $1$, $2$, $3$ has the form $p(x)=k(x-1)(x-2)(x-3)$. Then $p(4)=k\cdot3\cdot2\cdot1=6k=12$, so $k=2$, and
+\[p(0)=2(-1)(-2)(-3)=\boxed{-12}.\]
+Trap: (A) $12$ assumes $p(0)=p(4)$ by symmetry; (B) $-6$ forgets the factor $k=2$.
+
+\medskip\textbf{45.} Sketch $y=\sin x$ and the line $y=\frac{x}{10}$. Because $|\sin x|\le1$, any intersection has $\left|\frac{x}{10}\right|\le1$, so $-10\le x\le10$.
+\begin{itemize}[nosep]
+\item $x=0$ is a solution.
+\item On $(0,\pi]$: the sine curve starts above the line (its slope at $0$ is $1>\frac1{10}$) and ends below it ($\sin\pi=0<\frac{\pi}{10}$), so they cross once.
+\item On $(\pi,2\pi)$: $\sin x<0<\frac{x}{10}$, so there are no solutions.
+\item On $(2\pi,3\pi)$: the sine curve rises to $1$ at $x=\frac{5\pi}{2}\approx7.85$, where the line is only about $0.79$, so it crosses the line twice.
+\item On $[3\pi,10]$: $\sin x\le0<\frac{x}{10}$, so there are no solutions.
+\end{itemize}
+That gives $3$ positive solutions. Both sides are odd functions, so there are also $3$ negative solutions. The total is $3+3+1=\boxed{7}$. Trap: (B) $6$ forgets $x=0$; (A) $3$ counts only one side.
+\end{document}
