@@ -11,6 +11,18 @@ is the working example — copy that `.tex` as the starting template every week.
 - Run the build and verification commands below from the guide's own folder.
 - See [the repository index](../README.md) for current files and combined screenshot PDFs.
 
+### Organize incoming screenshots and photos
+
+Whenever you find raw screenshots or photos, organize them before building the guide. Run `markitdown` first and inspect the image if the Markdown misses any content. Use the visible section, question, or printed page to name the file.
+
+- Store every source image as a full-resolution, upright PNG. Move existing PNGs without re-encoding. Convert HEIC, JPEG, and other image formats to PNG before removing the original.
+- File quiz screenshots under `sources/section-quizzes/screenshots/` using the displayed question number, such as `section-9.4-quiz-question-02.png`.
+- File textbook photos under `sources/textbook/photos/`, such as `textbook-section-9.4-page-479-exercises-35-44.png`. Use `sources/textbook/screenshots/` for textbook screenshots and keep their existing section and sequence convention.
+- Put other images in the matching source folder, such as `sources/ap-packets/` or `sources/course-calendar/`, with a descriptive topic and page or date.
+- Preserve distinct images if names collide. Record the original name, new path, and original SHA-256 in `docs/file-moves.csv`. Verify that each PNG opens, retains the full image, and reads upright before deleting the raw copy. Update any links affected by the move.
+
+When adding section quizzes to an existing guide, keep the original numbering and append the quiz questions before Tommy's Questions. Preserve all choices in order, verify each answer, and list the quiz section and displayed question number on the source page.
+
 ---
 
 ## 1. What I need from Tommy

@@ -26,15 +26,15 @@ Each folder keeps the guide's TeX source, available PDF, and required figures to
 
 | Folder | Contents |
 |---|---|
-| [Section quizzes](sources/section-quizzes/) | [Combined 42-page PDF](sources/section-quizzes/section-quizzes-2.1-4.4.pdf), with section bookmarks; renamed originals in `screenshots/` |
+| [Section quizzes](sources/section-quizzes/) | [Combined 42-page PDF for 2.1–4.4](sources/section-quizzes/section-quizzes-2.1-4.4.pdf) and [PNG screenshots](sources/section-quizzes/screenshots/) including two questions each for 9.1, 9.2, 9.4, and 9.5 |
 | [Textbook](sources/textbook/) | Homework PDFs by section; [9-page screenshot supplement](sources/textbook/textbook-screenshot-supplement.pdf) for sections 2.2, 3.5, 4.1, and 4.2; renamed originals in `screenshots/` |
 | [Chapter 9 textbook photos](sources/textbook/photos/) | Eight PNGs covering exercises in sections 9.1–9.5. Each filename lists the section, printed page, and exercise range. |
 | [AP packets](sources/ap-packets/) | Original AP packet PDFs, retaining their source filenames |
 | [Course calendar](sources/course-calendar/) | Calendar workbook and a September–October screenshot from the 2026–2027 sheet |
 
-Quiz screenshot names use the section and the question number displayed in Schoology, for example `section-2.1-quiz-question-02.png`. Numbering gaps reflect the supplied screenshots; no missing questions were invented. Textbook screenshot names use the section and an ordered screenshot number, not a printed textbook page number.
+Always [organize incoming screenshots and photos](docs/WORKFLOW.md#organize-incoming-screenshots-and-photos) as full-resolution PNGs in the matching source folder. Quiz filenames use the section and the question number displayed in Schoology, for example `section-2.1-quiz-question-02.png`. Textbook screenshots use a sequence number. Textbook photos use the printed page and exercise range.
 
-The combined PDFs preserve every original screenshot at full resolution, one image per page. All original PNGs are retained. [File move history](docs/file-moves.csv) records every old filename, new location, and original SHA-256 checksum.
+The combined PDFs preserve the screenshots for their listed sections at full resolution, one image per page. [File move history](docs/file-moves.csv) records original filenames, new locations, and original SHA-256 checksums.
 
 ## Workflows and building
 
