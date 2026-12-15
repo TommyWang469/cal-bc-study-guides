@@ -27,6 +27,7 @@ Each folder keeps the guide's TeX source, available PDF, and required figures to
 |---|---|
 | [Section quizzes](sources/section-quizzes/) | [Combined 42-page PDF](sources/section-quizzes/section-quizzes-2.1-4.4.pdf), with section bookmarks; renamed originals in `screenshots/` |
 | [Textbook](sources/textbook/) | Homework PDFs by section; [9-page screenshot supplement](sources/textbook/textbook-screenshot-supplement.pdf) for sections 2.2, 3.5, 4.1, and 4.2; renamed originals in `screenshots/` |
+| [Chapter 9 textbook photos](sources/textbook/photos/) | Seven PNGs covering exercises in sections 9.1–9.5. Each filename lists the section, printed page, and exercise range. |
 | [AP packets](sources/ap-packets/) | Original AP packet PDFs, retaining their source filenames |
 | [Course calendar](sources/course-calendar/) | Calendar workbook and a September–October screenshot from the 2026–2027 sheet |
 
