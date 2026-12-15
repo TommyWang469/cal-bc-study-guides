@@ -13,6 +13,8 @@
 \newcommand{\prob}[1]{\par\noindent\makebox[2em][l]{\textbf{#1.}}}
 \newcommand{\ansitem}[1]{\item[\textbf{#1.}]}
 \newcommand{\evalint}[1]{Evaluate $\displaystyle #1$.}
+\newlist{choices}{enumerate}{1}
+\setlist[choices]{label=(\Alph*),leftmargin=4em,itemsep=5pt,topsep=8pt,parsep=0pt}
 \begin{document}
 Name \rule{2.9in}{.4pt}\hfill Date \rule{1.25in}{.4pt}\par\bigskip
 \prob{1}\evalint{\int x^2\cos x\,dx}
@@ -95,6 +97,82 @@ Name \rule{2.9in}{.4pt}\hfill Date \rule{1.25in}{.4pt}\par\bigskip
 \wsM
 \clearpage
 
+\prob{31}\evalint{\int_1^2 x\ln x\,dx}
+\begin{choices}
+\item $-\frac14-\ln 2$
+\item $\frac32-\ln 4$
+\item $-2+\ln 2$
+\item $-\frac34+\ln 4$
+\end{choices}
+\wsM
+\prob{32}\evalint{\int_0^1 x^3\sin x\,dx}
+\begin{choices}
+\item $2\sin 1-5\cos 1$
+\item $6\cos 1-\sin 1$
+\item $3\sin 1-5\cos 1$
+\item $5\cos 1-3\sin 1$
+\end{choices}
+\wsL
+\clearpage
+
+\prob{33}\evalint{\int\frac{\cos^3 x}{\sqrt{\sin x}}\,dx}
+\begin{choices}
+\item $2\sqrt{\cos x}-\frac23\cos^{3/2}x+C$
+\item $2\sqrt{\sin x}-\frac25\sin^{5/2}x+C$
+\item $\sqrt{\sin x}-\frac15\sin^{5/2}x+C$
+\item $\sqrt{\cos x}-\frac23\cos^{3/2}x+C$
+\end{choices}
+\wsM
+\prob{34}\evalint{\int\cos^2 x\sin^2 x\,dx}
+\begin{choices}
+\item $\frac14\left(x-\frac{\cos 4x}{4}\right)+C$
+\item $-\frac19\cos^2 x\sin^2 x+C$
+\item $\frac19\cos^3 x\sin^3 x+C$
+\item $\frac14\left(x-\frac{\sin 2x}{4}\right)+C$
+\item $\frac18\left(x-\frac{\sin 4x}{4}\right)+C$
+\end{choices}
+\wsM
+\clearpage
+
+\prob{35}\evalint{\int\frac{3x-5}{2x^2-5x-3}\,dx}
+\begin{choices}
+\item $\frac12\ln|2x+1|+\ln|x-3|+C$
+\item $\frac{13}{14}\ln|2x+1|+\frac47\ln|x-3|+C$
+\item $\frac57\ln|2x+1|+\frac17\ln|x-3|+C$
+\item $3\ln|2x+1|-5\ln|x-3|+C$
+\end{choices}
+\wsM
+\prob{36}\evalint{\int\frac{x^3-x^2}{x^2-x-2}\,dx}
+\begin{choices}
+\item $\frac{x^2}{2}+\frac43\ln|x-2|+\frac23\ln|x+1|+C$
+\item $\frac13\ln|x-2|-\frac23\ln|x+1|+C$
+\item $\frac{x^2}{2}+\frac23\ln|x-2|+\frac13\ln|x+1|+C$
+\item $\frac43\ln|x-2|+\frac23\ln|x+1|+C$
+\end{choices}
+\wsM
+\clearpage
+
+\prob{37}\evalint{\int\frac{1}{\sqrt{6x-x^2}}\,dx}
+\begin{choices}
+\item $\ln\!\left(\sqrt{6x-x^2}\right)+C$
+\item $\frac13\sin^{-1}(x-3)+C$
+\item $3\sin^{-1}\!\left(\frac{x-3}{3}\right)+C$
+\item $\sin^{-1}\!\left(\frac{x-3}{3}\right)+C$
+\item $-\frac{\sqrt{6x-x^2}}{x-3}+C$
+\end{choices}
+\wsM
+\prob{38}\evalint{\int\frac{1}{x^2-4x+5}\,dx}
+\begin{choices}
+\item $2\tan^{-1}(x-1)+C$
+\item $\ln|x-5|+\ln|x+1|+C$
+\item $\frac12\tan^{-1}(x-2)+C$
+\item $\tan^{-1}(x-2)+C$
+\item $\frac12\sin^{-1}(x-2)+C$
+\item $\dfrac{1}{\left(\frac{x^3}{3}-2x^2+5x\right)}+C$
+\end{choices}
+\wsS
+\clearpage
+
 \section*{Tommy's Questions}
 \textbf{Tommy 1.}\quad Let $R$ be the region under $y=\sin^2 x$ and above the $x$-axis for $0\le x\le \pi/2$. Give exact answers.
 \begin{enumerate}[label=\textbf{(\alph*)},leftmargin=2.5em,itemsep=0pt]
@@ -141,16 +219,16 @@ Name \rule{2.9in}{.4pt}\hfill Date \rule{1.25in}{.4pt}\par\bigskip
 \ansitem{12} $x\arccos x-\sqrt{1-x^2}+C$\par\vfill
 \ansitem{13} $\displaystyle-\frac{\sqrt{x^2+9}}{9x}+C$\par\vfill
 \ansitem{14} $\displaystyle-\frac{\cos(7x)}{14}-\frac{\cos x}{2}+C$\par\vfill
-\ansitem{15} $\displaystyle 1+\frac{\pi}{4}$
+\ansitem{15} $\displaystyle 1+\frac{\pi}{4}$\par\vfill
+\ansitem{16} $x\bigl((\ln x)^2-2\ln x+2\bigr)+C$\par\vfill
+\ansitem{17} $\displaystyle\frac{\sec^5 x}{5}-\frac{\sec^3 x}{3}+C$\par\vfill
+\ansitem{18} $\displaystyle\frac{10\pi}{3}\ln 2$\par\vfill
+\ansitem{19} $\displaystyle 2\sqrt{\sin x}-\frac25(\sin x)^{5/2}+C$
 \end{description}
 \clearpage
 
 \section*{Answer Key}
 \begin{description}[leftmargin=2.6em,labelwidth=2em,align=left,itemsep=0pt,parsep=0pt]
-\ansitem{16} $x\bigl((\ln x)^2-2\ln x+2\bigr)+C$\par\vfill
-\ansitem{17} $\displaystyle\frac{\sec^5 x}{5}-\frac{\sec^3 x}{3}+C$\par\vfill
-\ansitem{18} $\displaystyle\frac{10\pi}{3}\ln 2$\par\vfill
-\ansitem{19} $\displaystyle 2\sqrt{\sin x}-\frac25(\sin x)^{5/2}+C$\par\vfill
 \ansitem{20} $\displaystyle\frac{x^2}{2}+x+2\ln|x|+2\ln|x-1|+C$\par\vfill
 \ansitem{21} $\displaystyle\frac{\sqrt{x^2-25}}{25x}+C$\par\vfill
 \ansitem{22} $-\ln(2-\sin x)+C$\par\vfill
@@ -161,7 +239,15 @@ Name \rule{2.9in}{.4pt}\hfill Date \rule{1.25in}{.4pt}\par\bigskip
 \ansitem{27} $\displaystyle\frac{e^{4x}}{41}\bigl(4\sin(5x)-5\cos(5x)\bigr)+C$\par\vfill
 \ansitem{28} $\displaystyle 2\ln|x-4|+2\ln|x+1|-\frac{3}{2(x+1)^2}+C$\par\vfill
 \ansitem{29} $\displaystyle\frac{x}{9\sqrt{1-9x^2}}-\frac{\arcsin(3x)}{27}+C$\par\vfill
-\ansitem{30} $\displaystyle s(t)=10t+\frac{2-3\cos t+\cos^3 t}{9}\ \text{ft}$
+\ansitem{30} $\displaystyle s(t)=10t+\frac{2-3\cos t+\cos^3 t}{9}\ \text{ft}$\par\vfill
+\ansitem{31} \textbf{D}\quad $\displaystyle-\frac34+\ln 4$\par\vfill
+\ansitem{32} \textbf{D}\quad $5\cos 1-3\sin 1$\par\vfill
+\ansitem{33} \textbf{B}\quad $\displaystyle 2\sqrt{\sin x}-\frac25\sin^{5/2}x+C$\par\vfill
+\ansitem{34} \textbf{E}\quad $\displaystyle\frac18\left(x-\frac{\sin 4x}{4}\right)+C$\par\vfill
+\ansitem{35} \textbf{B}\quad $\displaystyle\frac{13}{14}\ln|2x+1|+\frac47\ln|x-3|+C$\par\vfill
+\ansitem{36} \textbf{A}\quad $\displaystyle\frac{x^2}{2}+\frac43\ln|x-2|+\frac23\ln|x+1|+C$\par\vfill
+\ansitem{37} \textbf{D}\quad $\displaystyle\sin^{-1}\!\left(\frac{x-3}{3}\right)+C$\par\vfill
+\ansitem{38} \textbf{D}\quad $\tan^{-1}(x-2)+C$
 \end{description}
 \clearpage
 
@@ -222,9 +308,9 @@ The last integral cancels the first term of the question, leaving $(\pi/2)f(\pi/
 % === SOURCELIST ===
 \rhead{\small Source List}
 \section*{Source List}
-These questions come from Sections 9.1 through 9.5. Use the printed page and exercise numbers to find similar problems.
+Questions 1--30 come from the textbook. Questions 31--38 come from the section quizzes.
 \begin{center}
-\renewcommand{\arraystretch}{1.14}
+\small\renewcommand{\arraystretch}{1.0}
 \begin{tabular*}{.92\linewidth}{@{\extracolsep{\fill}}lll@{}}
 \hline
 \textbf{Guide question} & \textbf{Textbook exercise} & \textbf{Page}\\
@@ -268,6 +354,16 @@ These questions come from Sections 9.1 through 9.5. Use the printed page and exe
 23 & 9.5 \#15 & 482\\
 15 & 9.5 \#17 & 482\\
 26 & 9.5 \#18 & 482\\
+\hline
+\textbf{Guide question} & \textbf{Section quiz} & \textbf{Question}\\
+31 & 9.1 Checking for Understanding & 1\\
+32 & 9.1 Checking for Understanding & 2\\
+33 & 9.2 Checking for Understanding & 1\\
+34 & 9.2 Checking for Understanding & 2\\
+35 & 9.4 Checking for Understanding & 1\\
+36 & 9.4 Checking for Understanding & 2\\
+37 & 9.5 Checking for Understanding & 1\\
+38 & 9.5 Checking for Understanding & 2\\
 \hline
 Tommy 1 & \multicolumn{2}{l}{Original --- not in the textbook}\\
 Tommy 2 & \multicolumn{2}{l}{Original --- not in the textbook}\\
